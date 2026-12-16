@@ -3,7 +3,7 @@
 
 package:
   name: r-waterml
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 499f7c6bb0fe3e560c4754723ec0686a1bda3973689820eea0917bd77f6c84b2
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
